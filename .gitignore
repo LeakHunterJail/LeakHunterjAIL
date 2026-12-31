@@ -6,3 +6,7 @@ dist/
 *.spec
 *.log
 *.backup
+
+# Local Windows release build
+Windows-Build/
+LeakHunterjAIL-Windows.zip
